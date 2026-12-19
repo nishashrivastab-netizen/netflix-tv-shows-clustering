@@ -99,4 +99,4 @@ netflix-tv-shows-clustering/
 
 This project demonstrates the application of K-Means and Hierarchical Clustering to explore patterns in Netflix TV Shows. The analysis highlights distinct catalogue segments, compares clustering approaches, and demonstrates how feature selection influences the results.
 
-**[View Project on GitHub](https://github.com/nishashrivastab-netizen/netflix-tv-shows-clustering)**
+
